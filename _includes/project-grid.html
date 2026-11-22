@@ -2,7 +2,7 @@
   {% assign projects = site.projets | sort: 'order' %}
   {% for project in projects %}
   <a class="project-card" href="{{ project.url | relative_url }}">
-    <img src="{{ project.image | relative_url }}" loading="lazy" alt="{{ project.card_alt }}">
+    <img src="{{ project.card_image | default: project.image | relative_url }}" loading="lazy" alt="{{ project.card_alt }}"{% if project.card_position %} style="object-position: {{ project.card_position }}"{% endif %}>
     <div class="project-card-text">
       <div>
         <h2>{{ project.title }}</h2>
