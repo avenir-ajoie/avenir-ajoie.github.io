@@ -21,6 +21,6 @@ Site de l'association, généré par [Jekyll](https://jekyllrb.com) et publié p
 ./serve.sh
 ```
 
-Le site est alors visible sur <http://localhost:4000> et se recharge tout seul à chaque modification (sauf `_config.yml` : relancer le script). Arrêter avec Ctrl-C.
+Le site est alors visible sur <http://localhost:4000>, et depuis un téléphone ou un autre ordinateur du même réseau à l'adresse affichée par le script (`./serve.sh --host 127.0.0.1` pour le limiter à cet ordinateur). Il se recharge tout seul à chaque modification (sauf `_config.yml` : relancer le script). Arrêter avec Ctrl-C.
 
 Au premier lancement, le script installe les gems dans `vendor/bundle` (quelques minutes). Il faut Ruby, Bundler et de quoi compiler, par exemple sous Debian/Ubuntu : `sudo apt install ruby-full build-essential zlib1g-dev`.
